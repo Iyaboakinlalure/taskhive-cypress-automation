@@ -1,0 +1,23 @@
+{
+    "title": "Test login functionality",
+    "description": "Verify that users can log in with valid credentials.",
+    "assignee": "Chuks Hassan",
+    "priority": "high",
+    "status": "To Do",
+    "dueDay": "29",
+    "dueDate": "29 Dec 2026",
+    "editDueDate": "Dec 29, 2026",
+
+    "updatedTask": {
+        "title": "Test authentication functionality",
+        "description": "Verify login, logout and session management.",
+        "assignee": "Chuks Hassan",
+        "priority": "low",
+        "status": "In Progress",
+        "dueDay": "30",
+        "dueDate": "30 Dec 2026",
+        "editDueDate": "Dec 30, 2026"
+    },
+
+    "longTitle": "This is a very long task title created to verify how TaskHive handles lengthy task titles and whether the application displays them correctly without breaking the layout of the Kanban board or affecting the functionality of other tasks."
+}
