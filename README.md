@@ -12,7 +12,7 @@ This project was completed as part of the Cypress Automation Capstone at The QA 
 **Author:** Iyabo Akinlalure  
 **Project:** Cypress Automation Capstone  
 **Date:** December 2026  
-**Test Environment:** https://staging-app.usetaskhive.com
+**Test Environment:** TaskHive Staging Environment
 
 ## Tools and Technologies
 
@@ -162,7 +162,9 @@ The `cypress.env.json` file must be excluded from GitHub using `.gitignore` to p
 Ensure that the base URL in `cypress.config.js` is configured as:
 
 ```javascript
-baseUrl: 'https://staging-app.usetaskhive.com'
+### Configure the Test Environment
+
+Ensure that the baseUrl in cypress.config.js is configured with the authorised TaskHive staging environment URL before executing the tests.
 ```
 
 Create a dedicated Kanban board named `QA Automation Board` before executing the board, task and collaboration test suites.
