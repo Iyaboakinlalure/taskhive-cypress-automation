@@ -3,3 +3,4 @@ cypress.env.json
 .env
 cypress/screenshots/
 cypress/videos/
+test-results.txt
